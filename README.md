@@ -1,6 +1,6 @@
 # SUCL : Couche Chronologique des Civilisations Cosmiques
 
-Ce depot contient la version texte complete du livre "SUCL : La Couche Chronologique des Civilisations Cosmiques". Toute la redaction est en ASCII afin d eviter les problemes d encodage et garantir la lisibilite universelle. Chaque dossier reprend un chapitre avec ses sous-sections detaillees.
+Ce depot contient la version texte complete du livre "SUCL : La Couche Chronologique des Civilisations Cosmiques". Chaque dossier reprend un chapitre avec ses sous-sections detaillees.
 
 ## A propos de ce livre
 
